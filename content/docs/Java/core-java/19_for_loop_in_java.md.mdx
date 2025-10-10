@@ -1,0 +1,118 @@
+---
+title: For Loop in Java
+---
+
+<Video id="gu6Agiy2xBg" />
+
+<Steps>
+  <Step>
+    ## Why For Loop?
+
+    * In a `while` loop, **initialization**, **condition**, and **update** are written separately.
+    * `for` loop allows all three in **one line** → more compact.
+  </Step>
+
+  <Step>
+    ## Syntax
+
+    ```java
+    for (initialization; condition; update) {
+        // statements
+    }
+    ```
+  </Step>
+
+  <Step>
+    ## Example 1 – Simple For Loop
+
+    ```java
+    for (int i = 1; i <= 4; i++) {
+        System.out.println("Hi " + i);
+    }
+    ```
+
+    👉 Output:
+
+    ```
+    Hi 1
+    Hi 2
+    Hi 3
+    Hi 4
+    ```
+  </Step>
+
+  <Step>
+    ## Example 2 – Nested For Loop
+
+    ```java
+    for (int i = 1; i <= 4; i++) {
+        System.out.println("Day " + i);
+
+        for (int j = 1; j < 9; j++) {
+            System.out.println(" " + (j + 8));
+        }
+    }
+    ```
+
+    👉 Output (sample):
+
+    ```
+    Day 1
+     9
+     10
+     11
+     ...
+     16
+    Day 2
+     9
+     10
+     ...
+    ```
+  </Step>
+
+  <Step>
+    ## Special Usage of For Loop
+
+    ### 1. Infinite Loop
+
+    ```java
+    for (;;) {
+        System.out.println("Running forever...");
+    }
+    ```
+
+    👉 Works like `while(true)`.
+
+    ### 2. For Loop as While Loop
+
+    * You can leave parts empty.
+
+    ```java
+    int i = 1;
+    for (; i <= 4;) {
+        System.out.println("Hi " + i);
+        i++;
+    }
+    ```
+
+    👉 Acts like a `while(i <= 4)` loop.
+
+    ### 3. Multiple Updates
+
+    ```java
+    for (int i = 1, j = 5; i <= j; i++, j--) {
+        System.out.println(i + " " + j);
+    }
+    ```
+
+    👉 Both `i` and `j` update together.
+  </Step>
+
+  <Step>
+    ## Key Notes
+
+    * Best suited when the **number of iterations is known**.
+    * More compact than `while`/`do-while`.
+    * Can be customized into **infinite**, **empty parts**, or **multiple updates**.
+  </Step>
+</Steps>
