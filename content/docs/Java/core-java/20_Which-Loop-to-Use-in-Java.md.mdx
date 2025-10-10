@@ -1,0 +1,102 @@
+---
+title: Which Loop to Use in Java?
+---
+
+<Video id="uO5nSTJ9Iz4" />
+
+<Steps>
+  <Step>
+    ## 1. **For Loop**
+
+    * Best when the **number of iterations is known** in advance.
+    * Example: print numbers from 1 to 10.
+
+    ```java
+    for (int i = 1; i <= 10; i++) {
+        System.out.println(i);
+    }
+    ```
+
+    ✅ Use **for** when:
+
+    * Fixed number of repetitions.
+    * Iterating with counter/index.
+  </Step>
+
+  <Step>
+    ## 2. **While Loop**
+
+    * Used when the **number of iterations is unknown**.
+    * Keeps running until a condition becomes false.
+
+    ```java
+    int i = 1;
+    while (i <= 10) {
+        System.out.println(i);
+        i++;
+    }
+    ```
+
+    ✅ Use **while** when:
+
+    * Loop depends on a **condition**.
+    * You may not enter the loop at all (if condition false at start).
+  </Step>
+
+  <Step>
+    ## 3. **Do-While Loop**
+
+    * Similar to `while`, but guarantees **at least one execution**.
+
+    ```java
+    int i = 11;
+    do {
+        System.out.println(i);  // runs once even though i <= 10 is false
+        i++;
+    } while (i <= 10);
+    ```
+
+    ✅ Use **do-while** when:
+
+    * Task must execute **at least once** before checking condition.
+    * Example: Menu-driven programs (ATM, game menu, etc.).
+  </Step>
+
+  <Step>
+    ## 4. **Enhanced For Loop (for-each)**
+
+    * Used for iterating **collections/arrays**.
+
+    ```java
+    int[] nums = {10, 20, 30};
+    for (int n : nums) {
+        System.out.println(n);
+    }
+    ```
+
+    ✅ Use **for-each** when:
+
+    * You want to directly access elements of arrays/collections.
+    * You don’t need an index.
+  </Step>
+
+  <Step>
+    ## 🔑 Summary Table
+
+    | Loop Type    | When to Use                                   |
+    | ------------ | --------------------------------------------- |
+    | **for**      | Known number of iterations                    |
+    | **while**    | Unknown number of iterations, condition-based |
+    | **do-while** | Must execute at least once                    |
+    | **for-each** | Arrays/collections traversal                  |
+  </Step>
+
+  <Step>
+    ## ⚡ Golden Rule
+
+    * Use **for** when you know *how many times*.
+    * Use **while** when you know *until when*.
+    * Use **do-while** when you need *at least once*.
+    * Use **for-each** for *collections/arrays*.
+  </Step>
+</Steps>
